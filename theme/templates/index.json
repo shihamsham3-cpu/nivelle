@@ -4,7 +4,7 @@
         "p1": { "type": "point", "settings": { "text": "30-day returns" } },
         "p2": { "type": "point", "settings": { "text": "Ships to 7 countries" } },
         "p3": { "type": "point", "settings": { "text": "Secure Shopify checkout" } },
-        "p4": { "type": "point", "settings": { "text": "Delivered in 10–25 business days" } }
+        "p4": { "type": "point", "settings": { "text": "Delivered in 12–25 business days" } }
       },
       "block_order": ["p1", "p2", "p3", "p4"],
       "settings": {
@@ -21,7 +21,7 @@
         "m2": { "type": "item", "settings": { "text": "Ships To 7 Countries" } },
         "m3": { "type": "item", "settings": { "text": "Secure Shopify Checkout" } },
         "m4": { "type": "item", "settings": { "text": "In Stock At Our Warehouse" } },
-        "m5": { "type": "item", "settings": { "text": "10–25 Day Delivery" } }
+        "m5": { "type": "item", "settings": { "text": "12–25 Day Delivery" } }
       },
       "block_order": ["m1", "m2", "m3", "m4", "m5"],
       "settings": { "label": "Why shop with Nivelle" }
@@ -44,7 +44,7 @@
     },
     "how": { "type": "icon-grid", "blocks": {
         "i1": { "type": "item", "settings": { "heading": "30-Day Returns", "body": "Thirty days from delivery to change your mind, in original condition." } },
-        "i2": { "type": "item", "settings": { "heading": "Where We Ship", "body": "United States, United Kingdom, Canada, Australia, UAE, Austria and the Maldives — delivered in 10–25 business days." } },
+        "i2": { "type": "item", "settings": { "heading": "Where We Ship", "body": "United States, United Kingdom, Canada, Australia, UAE, Austria and the Maldives — delivered in 12–25 business days." } },
         "i3": { "type": "item", "settings": { "heading": "Secure Checkout", "body": "Payment processed securely via Skrill." } },
         "i4": { "type": "item", "settings": { "heading": "In Stock", "body": "Everything shown is physically in stock at our warehouse. Sold-out colours are marked." } }
       },
