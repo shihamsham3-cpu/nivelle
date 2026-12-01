@@ -904,7 +904,7 @@ p {
   filter: drop-shadow(0 10px 10px rgba(0, 0, 0, 0.55));
 }
 
-.hero-photo .hero-charms .charm-taupe {
+.hero-photo .hero-charms .charm-charcoal {
   width: 76px;
   right: 44px;
   transform: rotate(-5deg);
@@ -941,7 +941,7 @@ p {
   .hero-charms { right: -2%; }
   .hero-photo .hero-charms-left .charm-bear { width: 68px; left: 32px; }
   .hero-photo .hero-charms-left .charm-alpaca { width: 50px; }
-  .hero-photo .hero-charms .charm-taupe { width: 64px; right: 36px; }
+  .hero-photo .hero-charms .charm-charcoal { width: 64px; right: 36px; }
   .hero-photo .hero-charms .charm-purple { width: 54px; }
 }
 
